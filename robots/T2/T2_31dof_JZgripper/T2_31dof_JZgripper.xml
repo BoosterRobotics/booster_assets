@@ -116,7 +116,7 @@
                   <joint name="left_wrist_yaw_joint" pos="0 0 0" axis="0 0 1" range="-0.748746 0.678933" actuatorfrcrange="-22 22" armature="0.007209" />
                   <geom class="visual" mesh="left_wrist_yaw_link" rgba="0.847 0.847 0.847 1" />
                   <body name="left_wrist_roll_link">
-                    <inertial pos="0.0719057 0.0143689 0.0168257" quat="0.156977 0.639972 0.0154462 0.752035" mass="0.320099" diaginertia="0.00206203 0.00196075 0.000379152" />
+                    <inertial pos="0.011775 0.0821964 0.000106937" quat="0.544759 0.466027 -0.532832 0.449607" mass="0.320099" diaginertia="0.0012504 0.00124078 0.000326094" />
                     <joint name="left_wrist_roll_joint" pos="0 0 0" axis="1 0 0" range="-1.36136 0.925025" actuatorfrcrange="-22 22" armature="0.007209" />
                     <geom class="visual" mesh="left_wrist_roll_link" rgba="0.847 0.847 0.847 1" />
                     <geom class="visual" pos="0.076 0.1585 0" quat="0.430457 0.430459 0.560987 0.560985" mesh="left_JZ_base_link" rgba="0.2078 0.2078 0.2078 1" />
@@ -194,7 +194,7 @@
                   <joint name="right_wrist_yaw_joint" pos="0 0 0" axis="0 0 1" range="-0.678933 0.748746" actuatorfrcrange="-22 22" armature="0.007209" />
                   <geom class="visual" mesh="right_wrist_yaw_link" rgba="0.847 0.847 0.847 1" />
                   <body name="right_wrist_roll_link">
-                    <inertial pos="-0.00994146 -0.014266 -0.112944" quat="0.987484 0.0700453 0.0699988 0.122759" mass="0.320099" diaginertia="0.00474029 0.00467555 0.000386478" />
+                    <inertial pos="0.011775 -0.0821964 -0.000110602" quat="0.449735 0.532907 -0.465901 0.544688" mass="0.320099" diaginertia="0.0012504 0.00124078 0.000326094" />
                     <joint name="right_wrist_roll_joint" pos="0 0 0" axis="1 0 0" range="-0.925025 1.36136" actuatorfrcrange="-22 22" armature="0.007209" />
                     <geom class="visual" mesh="right_wrist_roll_link" rgba="0.847 0.847 0.847 1" />
                     <geom class="visual" pos="0.076 -0.1585 0" quat="0.430457 -0.430459 0.560987 -0.560985" mesh="right_JZ_base_link" rgba="0.2078 0.2078 0.2078 1" />
