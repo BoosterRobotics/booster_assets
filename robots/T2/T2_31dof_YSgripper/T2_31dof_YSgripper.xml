@@ -126,7 +126,7 @@
                   <joint name="left_wrist_yaw_joint" pos="0 0 0" axis="0 0 1" range="-0.748746 0.678933" actuatorfrcrange="-22 22" armature="0.007209" />
                   <geom class="visual" mesh="left_wrist_yaw_link" rgba="0.847 0.847 0.847 1" />
                   <body name="left_wrist_roll_link">
-                    <inertial pos="0.00239333 0.0515662 0.0346636" quat="0.961499 -0.2673 -0.0462573 -0.0439438" mass="0.372759" diaginertia="0.000875986 0.000776343 0.000360496" />
+                    <inertial pos="0.00281797 0.0859198 0.000163766" quat="0.491631 0.50928 -0.491819 0.506999" mass="0.372759" diaginertia="0.00126007 0.00122598 0.000228626" />
                     <joint name="left_wrist_roll_joint" pos="0 0 0" axis="1 0 0" range="-1.36136 0.925025" actuatorfrcrange="-22 22" armature="0.007209" />
                     <geom class="visual" mesh="left_wrist_roll_link" rgba="0.847 0.847 0.847 1" />
                     <geom class="visual" pos="0 0.065 0" quat="-2.59734e-06 2.59735e-06 0.707105 0.707108" mesh="left_gripper_base" rgba="0.2078 0.2078 0.2078 1" />
@@ -145,7 +145,7 @@
                       <geom class="visual" mesh="left_right_driving_link" rgba="0.2078 0.2078 0.2078 1" />
                       <geom name="left_right_driving_link_collision" class="collision" type="mesh" mesh="left_right_driving_link" />
                       <body name="left_right_finger" pos="0.035855 0.021873 0.0035">
-                        <inertial pos="0.0185222 0.00367227 0.0133983" quat="0.530121 0.52821 0.644076 0.15853" mass="0.0236957" diaginertia="7.20082e-06 5.68488e-06 2.33004e-06" />
+                        <inertial pos="0.0218808 -0.00165679 0.00900639" quat="0.0828592 0.705405 -0.047969 0.702308" mass="0.0236957" diaginertia="4.44906e-06 4.42707e-06 1.20397e-06" />
                         <joint name="left_right_finger_joint" pos="0 0 0" axis="0 0 1" range="0 1.155" actuatorfrcrange="-1 1" />
                         <geom class="visual" mesh="left_right_finger" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="left_right_finger_collision" class="collision" type="mesh" mesh="left_right_finger" />
@@ -159,7 +159,7 @@
                       <geom class="visual" mesh="left_left_driving_link" rgba="0.2078 0.2078 0.2078 1" />
                       <geom name="left_left_driving_link_collision" class="collision" type="mesh" mesh="left_left_driving_link" />
                       <body name="left_left_finger" pos="0.035855 -0.021873 0.0035">
-                        <inertial pos="0.018521 -0.00368373 0.0133996" quat="0.15755 0.644396 0.528018 0.530216" mass="0.0236957" diaginertia="7.20821e-06 5.68955e-06 2.33269e-06" />
+                        <inertial pos="0.0218808 0.0016568 0.00899361" quat="-0.0479249 0.702303 0.0829032 0.705408" mass="0.0236957" diaginertia="4.44906e-06 4.42707e-06 1.20397e-06" />
                         <joint name="left_left_finger_joint" pos="0 0 0" axis="0 0 -1" range="0 1.155" actuatorfrcrange="-1 1" />
                         <geom class="visual" mesh="left_left_finger" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="left_left_finger_collision" class="collision" type="mesh" mesh="left_left_finger" />
@@ -214,7 +214,7 @@
                   <joint name="right_wrist_yaw_joint" pos="0 0 0" axis="0 0 1" range="-0.678933 0.748746" actuatorfrcrange="-22 22" armature="0.007209" />
                   <geom class="visual" mesh="right_wrist_yaw_link" rgba="0.847 0.847 0.847 1" />
                   <body name="right_wrist_roll_link">
-                    <inertial pos="0.00275713 -0.051235 0.0347239" quat="0.957734 0.259474 -0.0582898 0.109641" mass="0.372759" diaginertia="0.00087835 0.000767652 0.000361064" />
+                    <inertial pos="0.00257523 -0.0859198 0.000163502" quat="0.510159 0.491003 -0.507608 0.490905" mass="0.372759" diaginertia="0.00126056 0.00122618 0.000228907" />
                     <joint name="right_wrist_roll_joint" pos="0 0 0" axis="1 0 0" range="-0.925025 1.36136" actuatorfrcrange="-22 22" armature="0.007209" />
                     <geom class="visual" mesh="right_wrist_roll_link" rgba="0.847 0.847 0.847 1" />
                     <geom class="visual" pos="0 -0.065 0" quat="0.707105 0.707108 0 0" mesh="right_gripper_base" rgba="0.2078 0.2078 0.2078 1" />
@@ -233,7 +233,7 @@
                       <geom class="visual" mesh="right_right_driving_link" rgba="0.2078 0.2078 0.2078 1" />
                       <geom name="right_right_driving_link_collision" class="collision" type="mesh" mesh="right_right_driving_link" />
                       <body name="right_right_finger" pos="0.035855 0.021873 0.0035">
-                        <inertial pos="0.0185222 0.00367227 0.0133983" quat="0.530121 0.52821 0.644076 0.15853" mass="0.0236957" diaginertia="7.20082e-06 5.68488e-06 2.33004e-06" />
+                        <inertial pos="0.0218808 -0.00165679 0.00900639" quat="0.0828592 0.705405 -0.047969 0.702308" mass="0.0236957" diaginertia="4.44906e-06 4.42707e-06 1.20397e-06" />
                         <joint name="right_right_finger_joint" pos="0 0 0" axis="0 0 1" range="0 1.155" actuatorfrcrange="-1 1" />
                         <geom class="visual" mesh="right_right_finger" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="right_right_finger_collision" class="collision" type="mesh" mesh="right_right_finger" />
@@ -247,7 +247,7 @@
                       <geom class="visual" mesh="right_left_driving_link" rgba="0.2078 0.2078 0.2078 1" />
                       <geom name="right_left_driving_link_collision" class="collision" type="mesh" mesh="right_left_driving_link" />
                       <body name="right_left_finger" pos="0.035855 -0.021873 0.0035">
-                        <inertial pos="0.018521 -0.00368373 0.0133996" quat="0.15755 0.644396 0.528018 0.530216" mass="0.0236957" diaginertia="7.20821e-06 5.68955e-06 2.33269e-06" />
+                        <inertial pos="0.0218808 0.0016568 0.00899361" quat="-0.0479249 0.702303 0.0829032 0.705408" mass="0.0236957" diaginertia="4.44906e-06 4.42707e-06 1.20397e-06" />
                         <joint name="right_left_finger_joint" pos="0 0 0" axis="0 0 -1" range="0 1.155" actuatorfrcrange="-1 1" />
                         <geom class="visual" mesh="right_left_finger" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="right_left_finger_collision" class="collision" type="mesh" mesh="right_left_finger" />
